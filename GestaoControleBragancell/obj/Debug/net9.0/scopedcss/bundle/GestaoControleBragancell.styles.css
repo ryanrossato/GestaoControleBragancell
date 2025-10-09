@@ -1,0 +1,90 @@
+/* _content/GestaoControleBragancell/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-8tsgyibbx4] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-8tsgyibbx4] {
+  color: #0077cc;
+}
+
+.btn-primary[b-8tsgyibbx4] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-8tsgyibbx4], .nav-pills .show > .nav-link[b-8tsgyibbx4] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-8tsgyibbx4] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-8tsgyibbx4] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-8tsgyibbx4] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-8tsgyibbx4] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-8tsgyibbx4] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+
+// No arquivo Login.cshtml.cs
+
+public class LoginModel : PageModel[b-8tsgyibbx4] {
+    // ... public class InputModel
+
+{
+    [Required(ErrorMessage = "Email necessário")] [EmailAddress(ErrorMessage = "O Email está em um formato inválido.")] public string Email
+
+{
+    get;
+    set;
+}
+
+[Required(ErrorMessage = "Senha necessária")]
+[DataType(DataType.Password)]
+public string Password[b-8tsgyibbx4] {
+    get;
+    set;
+}
+
+// ... outras propriedades[b-8tsgyibbx4]
+}
+
+// ...
+
+// Certifique-se de que o OnPostAsync está adicionando o erro do servidor corretamente:
+public async Task<IActionResult > OnPostAsync(string returnUrl = null)[b-8tsgyibbx4] {
+    // ... if (result.Succeeded)
+
+{
+    // ...
+}
+
+else[b-8tsgyibbx4] {
+    // Adiciona a mensagem de erro que aparecerá no asp-validation-summary="ModelOnly" ModelState.AddModelError(string.Empty, "Login ou Senha incorretos.");
+    return Page();
+}
+
+}
+}

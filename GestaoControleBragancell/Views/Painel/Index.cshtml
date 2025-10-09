@@ -1,0 +1,45 @@
+﻿@model List<GestaoControleBragancell.Models.Cliente>
+
+@{
+    Layout = "_Layout";  // assume que o layout está em Views/Shared/_Layout.cshtml
+    ViewData["Title"] = "Pesquisa de Clientes";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form method="get" asp-action="Index">
+    <input type="text" name="pesquisa" placeholder="Digite o atributo" />
+    <button type="submit">Pesquisar</button>
+</form>
+
+<!-- Tabela com layout personalizado -->
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">ID</th>
+            <th scope="col">Nome</th>
+            <th scope="col">Email</th>
+            <th scope="col">Celular</th>
+            <th scope="col" class="text-end">Ações</th>        
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var cliente in Model)
+        {
+            <tr>
+                <th scope="row">@cliente.Id</th>
+                <td>@cliente.Id</td>
+                <td>@cliente.Nome</td>
+                <td>@cliente.Email</td>
+                <td>@cliente.Celular</td>
+                <td class="text-end">
+                    <div class="btn-group" role="group" aria-label="Basic example">
+                        <button type="button" class="btn btn-primary">Editar</button>
+                        <button type="button" class="btn btn-danger">Apagar</button>
+                    </div>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

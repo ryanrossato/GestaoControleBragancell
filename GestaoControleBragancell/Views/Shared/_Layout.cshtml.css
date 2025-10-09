@@ -46,3 +46,44 @@ button.accept-policy {
   white-space: nowrap;
   line-height: 60px;
 }
+
+// No arquivo Login.cshtml.cs
+
+public class LoginModel : PageModel {
+    // ... public class InputModel
+
+{
+    [Required(ErrorMessage = "Email necessário")] [EmailAddress(ErrorMessage = "O Email está em um formato inválido.")] public string Email
+
+{
+    get;
+    set;
+}
+
+[Required(ErrorMessage = "Senha necessária")]
+[DataType(DataType.Password)]
+public string Password {
+    get;
+    set;
+}
+
+// ... outras propriedades
+}
+
+// ...
+
+// Certifique-se de que o OnPostAsync está adicionando o erro do servidor corretamente:
+public async Task<IActionResult > OnPostAsync(string returnUrl = null) {
+    // ... if (result.Succeeded)
+
+{
+    // ...
+}
+
+else {
+    // Adiciona a mensagem de erro que aparecerá no asp-validation-summary="ModelOnly" ModelState.AddModelError(string.Empty, "Login ou Senha incorretos.");
+    return Page();
+}
+
+}
+}

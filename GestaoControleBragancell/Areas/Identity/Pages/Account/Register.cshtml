@@ -1,0 +1,90 @@
+﻿@page
+@model RegisterModel
+<Br />
+@{
+    ViewData["Title"] = "REGISTRAR";
+}
+
+<style>
+    /* 1. ESTILO PADRÃO: Borda azul simples e fixa para todos os inputs normais (form-control) */
+    .form-control {
+        border-color: #007bff !important; /* Azul padrão do Bootstrap */
+        border-width: 1px !important;
+        box-shadow: none !important;
+    }
+
+        .form-control:focus {
+            border-color: #0056b3 !important;
+        }
+
+        .form-control.is-invalid {
+            border-color: #dc3545 !important;
+            box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+        }
+
+    .form-floating > .form-control.is-invalid ~ label::after,
+    .form-floating > .form-control:focus.is-invalid ~ label::after {
+        box-shadow: 0 0.5rem 0 0.5rem #fff !important;
+    }
+</style>
+
+<div class="d-flex justify-content-center align-items-center vh-100">
+    <div class="text-center" style="width:100%; max-width:400px;">
+        <h1>@ViewData["Title"]</h1>
+
+        <section>
+            <br />
+            <hr />
+
+            <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+
+                <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
+
+                <!-- CAMPO NOME -->
+                <label style="font-size:30px;">Nome</label>
+                <br /><br />
+                <div class="form-floating mb-3">
+                    <input asp-for="Input.Nome" class="form-control" autocomplete="name" aria-required="true" placeholder="SEU NOME" />
+                    <label asp-for="Input.Nome" class="form-label">Nome</label>
+                    <span asp-validation-for="Input.Nome" class="text-danger"></span>
+                </div>
+
+                <!-- CAMPO EMAIL -->
+                <label style="font-size:30px;">Email</label>
+                <br /><br />
+                <div class="form-floating mb-3">
+                    <input asp-for="Input.Email" class="form-control" autocomplete="username" aria-required="true" placeholder="DIGITE SEU MELHOR E-MAIL" />
+                    <label asp-for="Input.Email" class="form-label">E-mail</label>
+                    <span asp-validation-for="Input.Email" class="text-danger"></span>
+                </div>
+
+                <!-- CAMPO SENHA -->
+                <label style="font-size:30px;">Senha</label>
+                <br /><br />
+                <div class="form-floating mb-3">
+                    <input asp-for="Input.Password" class="form-control" autocomplete="new-password" aria-required="true" placeholder="SENHA" />
+                    <label asp-for="Input.Password">Senha</label>
+                    <span asp-validation-for="Input.Password" class="text-danger"></span>
+                </div>
+
+                <!-- CONFIRMAR SENHA -->
+                <div class="form-floating mb-3">
+                    <input asp-for="Input.ConfirmPassword" class="form-control" autocomplete="new-password" aria-required="true" placeholder="SENHA" />
+                    <label asp-for="Input.ConfirmPassword">Confirmar Senha</label>
+                    <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
+                </div>
+
+                <button id="registerSubmit" type="submit" class="w-100 btn btn-lg btn-primary">Registrar</button>
+
+                <div class="mt-3">
+                    <br /><br />
+                </div>
+            </form>
+        </section>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+<br />
