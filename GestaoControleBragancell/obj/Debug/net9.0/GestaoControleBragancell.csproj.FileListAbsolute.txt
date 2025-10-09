@@ -359,9 +359,7 @@ C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\ob
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
-C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\bc4yb09enj-wguxdu8u7j.gz
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\xl6dn9zswk-61n19gt1b8.gz
-C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\0swshmuy43-xtxxf3hu2r.gz
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\u7l4sn8haj-bqjiyaj88i.gz
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\7r6i5ij7yx-c2jlpeoesf.gz
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\8wd9xeowce-erw9l3u2r3.gz
@@ -434,3 +432,5 @@ C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\ob
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\GestaoControleBragancell.pdb
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\GestaoControleBragancell.genruntimeconfig.cache
 C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\ref\GestaoControleBragancell.dll
+C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\bc4yb09enj-9rqjfd2y1k.gz
+C:\GestaoControleBragancell\GestaoControleBragancell\GestaoControleBragancell\obj\Debug\net9.0\compressed\0swshmuy43-buurw0ed3v.gz

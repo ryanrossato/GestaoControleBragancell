@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestaoControleBragancell")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+938e70258aec3e34b2a6e3589eb2bcf0d3bad036")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e5558377bfc92d293566738f491a9327eba2fb28")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestaoControleBragancell")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestaoControleBragancell")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|c:\\gestaocontrolebragancell\\gestaocontrolebragancell\\gestaocontrolebragancell\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|solutionrelative:gestaocontrolebragancell\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|c:\\gestaocontrolebragancell\\gestaocontrolebragancell\\gestaocontrolebragancell\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|solutionrelative:gestaocontrolebragancell\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|c:\\gestaocontrolebragancell\\gestaocontrolebragancell\\gestaocontrolebragancell\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|solutionrelative:gestaocontrolebragancell\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|c:\\gestaocontrolebragancell\\gestaocontrolebragancell\\gestaocontrolebragancell\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|solutionrelative:gestaocontrolebragancell\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -53,10 +65,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|c:\\gestaocontrolebragancell\\gestaocontrolebragancell\\gestaocontrolebragancell\\views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|solutionrelative:gestaocontrolebragancell\\views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|c:\\gestaocontrolebragancell\\gestaocontrolebragancell\\gestaocontrolebragancell\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|solutionrelative:gestaocontrolebragancell\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0DA36490-E7B2-4B13-B2B9-C05594B357E0}|GestaoControleBragancell\\GestaoControleBragancell.csproj|c:\\gestaocontrolebragancell\\gestaocontrolebragancell\\gestaocontrolebragancell\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -134,24 +142,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Error.cshtml",
-              "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\Error.cshtml",
-              "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Shared\\Error.cshtml",
-              "ToolTip": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\Error.cshtml",
-              "RelativeToolTip": "GestaoControleBragancell\\Views\\Shared\\Error.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-06T22:57:07.382Z",
+              "DocumentIndex": 0,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "GestaoControleBragancell\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "GestaoControleBragancell\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-09T22:45:08.443Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\_ViewStart.cshtml",
@@ -163,7 +171,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\_ViewImports.cshtml",
@@ -175,7 +183,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "GestaoControleBragancell\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T18:54:13.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "GestaoControleBragancell\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T22:57:07.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "GestaoControleBragancell\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "GestaoControleBragancell\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFYAAAAAAAAAAAA1wGYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-09T22:44:50.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\appsettings.json",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\appsettings.json",
@@ -188,7 +234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "desktop.ini",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\desktop.ini",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Shared\\desktop.ini",
@@ -200,7 +246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "Cliente.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Models\\Cliente.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Models\\Cliente.cs",
@@ -212,7 +258,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "PainelController.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Controllers\\PainelController.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Controllers\\PainelController.cs",
@@ -224,7 +270,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Clientes\\Index.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Clientes\\Index.cshtml",
@@ -236,7 +282,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "ClientesController.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Controllers\\ClientesController.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Controllers\\ClientesController.cs",
@@ -248,7 +294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Program.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Program.cs",
@@ -260,7 +306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Clientes\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Clientes\\Index.cshtml.cs",
@@ -272,7 +318,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "Create.cshtml.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Clientes\\Create.cshtml.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Clientes\\Create.cshtml.cs",
@@ -284,7 +330,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Clientes\\Create.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Clientes\\Create.cshtml",
@@ -296,19 +342,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "GestaoControleBragancell\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAAC8AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T18:54:13.012Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Models\\ApplicationUser.cs",
@@ -320,7 +354,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 30,
               "Title": "20251004204700_CriarTabelaClientes.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Data\\Migrations\\20251004204700_CriarTabelaClientes.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Data\\Migrations\\20251004204700_CriarTabelaClientes.cs",
@@ -332,7 +366,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 31,
               "Title": "20251004204456_AdicionarColunaCpfEmApplicationUser.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Data\\Migrations\\20251004204456_AdicionarColunaCpfEmApplicationUser.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Data\\Migrations\\20251004204456_AdicionarColunaCpfEmApplicationUser.cs",
@@ -344,7 +378,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "Logout.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
@@ -356,7 +390,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Data\\ApplicationDbContext.cs",
@@ -368,7 +402,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "Logout.cshtml.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
@@ -380,7 +414,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 32,
               "Title": "20251004202738_AdicionarColunaNomeEmApplicationUser.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Data\\Migrations\\20251004202738_AdicionarColunaNomeEmApplicationUser.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Data\\Migrations\\20251004202738_AdicionarColunaNomeEmApplicationUser.cs",
@@ -392,7 +426,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "Register.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
@@ -404,7 +438,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 23,
               "Title": "GestaoControleBragancell.csproj",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell.csproj",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\GestaoControleBragancell.csproj",
@@ -416,7 +450,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "Register.cshtml.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
@@ -428,7 +462,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 22,
               "Title": "EmailSender.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Services\\EmailSender.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Services\\EmailSender.cs",
@@ -440,7 +474,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "_LoginPartial.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Shared\\_LoginPartial.cshtml",
@@ -452,7 +486,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 28,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Painel\\Index.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Painel\\Index.cshtml",
@@ -464,7 +498,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 25,
               "Title": "Login.cshtml.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
@@ -476,7 +510,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Home\\Privacy.cshtml",
@@ -488,7 +522,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 26,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Views\\Home\\Index.cshtml",
@@ -500,7 +534,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 29,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\GestaoControleBragancell\\GestaoControleBragancell\\GestaoControleBragancell\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "GestaoControleBragancell\\Controllers\\HomeController.cs",

@@ -83,3 +83,21 @@ body {
     border: 2px solid #ccc; /* borda cinza clara */
     border-radius: 8px; /* cantos arredondados, opcional */
 }
+
+.dark {
+    background: #121212;
+    color: #eee;
+}
+
+    .dark header {
+        background: rgba(30,30,30,0.9);
+    }
+
+    .dark .card {
+        background: #1e1e1e;
+        color: #eee;
+    }
+
+    .dark footer {
+        background: #1e1e1e;
+    }
